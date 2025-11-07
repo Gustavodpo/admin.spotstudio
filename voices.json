@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": "br-ana-01",
+    "name": "Ana",
+    "description": "Voz clara e amigável, ideal para narrações explicativas e conversas casuais.",
+    "gender": "Feminino",
+    "styles": ["Conversacional", "Jovem Dinâmico", "Storytelling", "Infantil", "Emocional", "Varejo Animado", "Institucional", "Promoção/Retail", "Noticioso"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-bruno-01",
+    "name": "Bruno",
+    "description": "Voz grave e confiante, perfeita para anúncios institucionais e narrações sérias.",
+    "gender": "Masculino",
+    "styles": ["Institucional", "Sério", "Noticioso", "Documentário", "Anunciante Clássico", "Alto Impacto", "Storytelling", "Emocional", "Conversacional", "Dramático"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Puck"
+  },
+  {
+    "id": "br-carla-01",
+    "name": "Carla",
+    "description": "Voz enérgica e vibrante, excelente para promoções de varejo e chamadas para ação.",
+    "gender": "Feminino",
+    "styles": ["Promoção/Retail", "Alto Impacto", "Varejo Animado", "Conversacional", "Jovem Dinâmico", "Anunciante Clássico", "Storytelling", "Caricato", "Sarcástico", "Urgente"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Zephyr"
+  },
+  {
+    "id": "br-davi-01",
+    "name": "Davi",
+    "description": "Voz versátil e expressiva, ótima para contar histórias e criar conexões emocionais.",
+    "gender": "Masculino",
+    "styles": ["Storytelling", "Sério", "Emocional", "Caricato", "Conversacional", "Anunciante Clássico", "Jovem Dinâmico", "Institucional", "Documentário", "Dramático", "Poético"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Charon"
+  },
+  {
+    "id": "br-elisa-01",
+    "name": "Elisa",
+    "description": "Voz calma e articulada, adequada para notícias, documentários e mensagens informativas.",
+    "gender": "Feminino",
+    "styles": ["Noticioso", "Institucional", "Sério", "Conversacional", "Storytelling", "Documentário", "Emocional", "Anunciante Clássico", "Sussurrado", "Educacional"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-mariana-01",
+    "name": "Mariana",
+    "description": "Voz suave e acolhedora, perfeita para narrações de storytelling e mensagens que buscam criar uma conexão emocional.",
+    "gender": "Feminino",
+    "styles": ["Storytelling", "Emocional", "Sussurrado", "Conversacional", "Institucional", "Documentário"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-felipe-01",
+    "name": "Felipe",
+    "description": "Voz jovem e dinâmica, ideal para spots de varejo e chamadas de ação que precisam de energia.",
+    "gender": "Masculino",
+    "styles": ["Jovem Dinâmico", "Varejo Animado", "Promoção/Retail", "Alto Impacto", "Conversacional", "Caricato", "Sarcástico"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Charon"
+  },
+  {
+    "id": "br-ricardo-01",
+    "name": "Ricardo",
+    "description": "Voz madura e imponente, ideal para anúncios clássicos, institucionais e documentários que exigem credibilidade.",
+    "gender": "Masculino",
+    "styles": ["Anunciante Clássico", "Institucional", "Sério", "Documentário", "Noticioso", "Alto Impacto"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Puck"
+  },
+  {
+    "id": "br-sofia-01",
+    "name": "Sofia",
+    "description": "Voz feminina madura e sofisticada, perfeita para marcas de luxo, narrações institucionais e mensagens elegantes.",
+    "gender": "Feminino",
+    "styles": ["Institucional", "Storytelling", "Sério", "Anunciante Clássico", "Documentário"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-lucas-01",
+    "name": "Lucas",
+    "description": "Tom masculino claro e neutro, excelente para notícias, e-learning e apresentações corporativas.",
+    "gender": "Masculino",
+    "styles": ["Noticioso", "Institucional", "Conversacional", "Sério", "Documentário", "Informativo Técnico"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Puck"
+  },
+  {
+    "id": "br-julia-01",
+    "name": "Júlia",
+    "description": "Voz feminina jovem e energética, com um toque divertido. Ideal para varejo jovem, podcasts e conteúdo dinâmico.",
+    "gender": "Feminino",
+    "styles": ["Jovem Dinâmico", "Varejo Animado", "Promoção/Retail", "Conversacional", "Caricato"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Zephyr"
+  },
+  {
+    "id": "br-pedro-01",
+    "name": "Pedro",
+    "description": "Voz masculina profunda e serena, ideal para meditação, narrações de documentários e conteúdos que exigem confiança.",
+    "gender": "Masculino",
+    "styles": ["Documentário", "Storytelling", "Sério", "Institucional", "Sussurrado", "Relaxante"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Fenrir"
+  },
+  {
+    "id": "br-beatriz-01",
+    "name": "Beatriz",
+    "description": "Voz feminina madura e serena, ideal para narrações de bem-estar, meditação e marcas que buscam transmitir calma e confiança.",
+    "gender": "Feminino",
+    "styles": ["Storytelling", "Institucional", "Sussurrado", "Emocional", "Conversacional", "Documentário", "Relaxante"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-thiago-01",
+    "name": "Thiago",
+    "description": "Tom masculino carismático e vendedor, perfeito para varejo dinâmico, promoções e spots que exigem uma energia contagiante.",
+    "gender": "Masculino",
+    "styles": ["Varejo Animado", "Promoção/Retail", "Jovem Dinâmico", "Alto Impacto", "Caricato", "Conversacional"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Charon"
+  },
+  {
+    "id": "br-laura-01",
+    "name": "Laura",
+    "description": "Voz feminina clara e objetiva, excelente para e-learning, tutoriais, vídeos técnicos e narrações informativas que demandam precisão.",
+    "gender": "Feminino",
+    "styles": ["Informativo Técnico", "Institucional", "Noticioso", "Conversacional", "Sério", "Educacional"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-heitor-01",
+    "name": "Heitor",
+    "description": "Voz masculina profunda e marcante, com um tom épico. Ideal para trailers, documentários dramáticos e anúncios de grande impacto.",
+    "gender": "Masculino",
+    "styles": ["Dramático", "Alto Impacto", "Documentário", "Storytelling", "Anunciante Clássico", "Sério", "Épico"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Fenrir"
+  },
+  {
+    "id": "br-neo-01",
+    "name": "Neo",
+    "description": "Voz masculina neutra e moderna, com entonação clara e ritmo adaptável, perfeita para tutoriais e apresentações corporativas.",
+    "gender": "Neutro",
+    "styles": ["Institucional", "Informativo Técnico", "Conversacional", "Storytelling", "Robótico", "Educacional"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  },
+  {
+    "id": "br-miguel-01",
+    "name": "Miguel",
+    "description": "Voz masculina profunda e serena, ideal para meditação, narrações de documentários e conteúdos que exigem confiança.",
+    "gender": "Masculino",
+    "styles": ["Documentário", "Storytelling", "Sério", "Institucional", "Sussurrado"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Fenrir"
+  },
+  {
+    "id": "br-carlos-01",
+    "name": "Carlos",
+    "description": "Voz masculina séria e institucional, ideal para comunicados oficiais e narrações que exigem credibilidade.",
+    "gender": "Masculino",
+    "styles": ["Sério", "Institucional", "Noticioso", "Documentário", "Anunciante Clássico", "Informativo Técnico"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Puck"
+  },
+  {
+    "id": "br-sofia-02",
+    "name": "Sofia",
+    "description": "Voz feminina quente e conversacional, ideal para podcasts e conteúdos que buscam uma conexão próxima com o ouvinte.",
+    "gender": "Feminino",
+    "styles": ["Conversacional", "Storytelling", "Emocional", "Jovem Dinâmico", "Sussurrado"],
+    "language": "pt-BR",
+    "provider": "gemini",
+    "apiName": "Kore"
+  }
+]

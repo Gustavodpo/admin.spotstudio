@@ -1,0 +1,5 @@
+{
+  "name": "SpotStudio",
+  "description": "Uma ferramenta de produção de áudio que usa a IA do Gemini para analisar roteiros, sugerir vozes, detectar diálogos e gerar áudio de alta qualidade em formato WAV 16-bit, 24 kHz. Inclui histórico, presets e um catálogo de vozes para agilizar a produção de spots comerciais e locuções.",
+  "requestFramePermissions": []
+}
